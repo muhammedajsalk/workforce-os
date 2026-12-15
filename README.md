@@ -1,15 +1,15 @@
-# WorkforceOS 🚀
+# WorkforceOS 
 ### AI-Powered Workforce Management Platform
 
 **WorkforceOS** is a multi-tenant workforce management SaaS platform designed to simplify employee management, QR-based attendance tracking, workforce analytics, and business operations.
 
 The goal is to provide organizations with a centralized platform to manage employees, branches, attendance, shifts, and workforce insights.
 
-> 🚧 **Project Status:** Under Active Development
+> **Project Status:** Under Active Development
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 Managing employees and tracking attendance across multiple branches can be challenging for growing businesses.
 
@@ -27,16 +27,16 @@ The platform is being designed for small and medium-sized businesses, startups, 
 
 ---
 
-## ✨ Planned Features
+## Planned Features
 
-### 👥 Employee Management
+### Employee Management
 - Employee registration and onboarding.
 - Employee profiles and identification.
 - Department and designation management.
 - Employee status management.
 - Bulk employee import.
 
-### 📱 QR-Based Attendance
+### QR-Based Attendance
 - Dynamic QR code generation.
 - Employee QR code scanning.
 - Check-in and check-out.
@@ -44,27 +44,27 @@ The platform is being designed for small and medium-sized businesses, startups, 
 - Attendance history.
 - Attendance validation and security.
 
-### 🏢 Organization Management
+### Organization Management
 - Organization registration.
 - Multiple branch management.
 - Organization settings.
 - Employee assignment to branches.
 - Role-based permissions.
 
-### 📊 Dashboard & Analytics
+### Dashboard & Analytics
 - Daily attendance overview.
 - Present and absent employee statistics.
 - Late arrival tracking.
 - Working hours analysis.
 - Attendance reports.
 
-### 📅 Shift & Leave Management
+### Shift & Leave Management
 - Shift creation and assignment.
 - Leave requests.
 - Leave approval workflows.
 - Employee availability tracking.
 
-### 🤖 AI Workforce Intelligence
+### AI Workforce Intelligence
 - Natural-language attendance queries.
 - AI-generated workforce reports.
 - Attendance trend analysis.
@@ -74,7 +74,7 @@ The platform is being designed for small and medium-sized businesses, startups, 
 
 ---
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 The following technologies are planned for the platform. The implementation will evolve as development progresses.
 
@@ -98,7 +98,7 @@ The following technologies are planned for the platform. The implementation will
 
 ---
 
-## 🏗️ System Architecture
+## System Architecture
 
 WorkforceOS is planned as a modular, multi-tenant SaaS application.
 
@@ -127,7 +127,7 @@ WorkforceOS is planned as a modular, multi-tenant SaaS application.
 
 ---
 
-## 📂 Repository Structure
+## Repository Structure
 
 ```text
 workforce-os/
@@ -195,7 +195,7 @@ Security and scalability are important parts of the project.
 
 ---
 
-## 🗺️ Development Roadmap
+## Development Roadmap
 
 | Phase | Module | Status |
 |---|---|---|
@@ -214,7 +214,7 @@ Security and scalability are important parts of the project.
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -258,7 +258,7 @@ Development commands will be added as the application packages are implemented.
 
 ---
 
-## 🧪 Testing
+## Testing
 
 The project will include:
 
@@ -271,7 +271,7 @@ The project will include:
 
 ---
 
-## 🎯 Project Goals
+## Project Goals
 
 This project is being developed to demonstrate practical software engineering skills in:
 
@@ -289,7 +289,7 @@ This project is being developed to demonstrate practical software engineering sk
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Contributions, suggestions, and feedback are welcome.
 
@@ -299,13 +299,13 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines.
 
 ---
 
-## 📄 License
+## License
 
 License information will be added later.
 
 ---
 
-## 👨‍💻 Developer
+## Developer
 
 **Muhammed Ajsal K**
 
@@ -315,6 +315,6 @@ Full Stack Engineer | Web & Mobile Development | Cloud & DevOps
 
 ---
 
-⭐ If you find this project interesting, consider giving it a star!
+If you find this project interesting, consider giving it a star!
 
 **WorkforceOS — Simplifying Workforce Management with Technology.**
