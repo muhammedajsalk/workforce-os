@@ -5,7 +5,7 @@
 
 The goal is to provide organizations with a centralized platform to manage employees, branches, attendance, shifts, and workforce insights.
 
-> **Project Status:** Under Active Development
+> **Project Status:** Under Active Development.
 
 ---
 
